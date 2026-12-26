@@ -1,5 +1,5 @@
-// Name: Akyeaw Benjamin Kofi
-// Student ID: 22475622
+// Name: Kumi Kingsford
+// Student ID: 22482205
 // Question 1: Encapsulation - Test Program
 
 public class WalletTest {

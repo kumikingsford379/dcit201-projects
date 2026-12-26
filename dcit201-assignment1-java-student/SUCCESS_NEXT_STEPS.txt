@@ -2,7 +2,7 @@
 ║                                                                       ║
 ║                  🎉 SUCCESS! PUSHED TO GITHUB! 🎉                    ║
 ║                                                                       ║
-║                   Akyeaw Benjamin Kofi (22475622)                 ║
+║                   Kumi Kingsford (22482205)                 ║
 ║                                                                       ║
 ╚═══════════════════════════════════════════════════════════════════════╝
 
@@ -11,7 +11,7 @@
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 📍 REPOSITORY URL:
-https://github.com/Akyeaw-Benjamin/assignment1-java-22475622
+https://github.com/kumikingsford379/assignment1-java-22482205
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -41,11 +41,11 @@ https://github.com/Akyeaw-Benjamin/assignment1-java-22475622
 STEP 1: VERIFY YOUR REPOSITORY
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-1. Visit: https://github.com/Akyeaw-Benjamin/assignment1-java-22475622
+1. Visit: https://github.com/kumikingsford379/assignment1-java-22482205
 
 2. Check that you see:
-   ✓ Your name in README.md: Akyeaw Benjamin Kofi
-   ✓ Student ID: 22475622
+   ✓ Your name in README.md: Kumi Kingsford
+   ✓ Student ID: 22482205
    ✓ All 4 folders: q1-encapsulation, q2-inheritance, q3-polymorphism, q4-abstraction
    ✓ 7 commits in the commit history
 
@@ -64,7 +64,7 @@ STEP 2: DOWNLOAD ZIP FROM GITHUB
 2. Click "Download ZIP"
 
 3. Save the file (it will be named something like:
-   assignment1-java-22475622-main.zip)
+   assignment1-java-22482205-main.zip)
 
 4. Extract the ZIP to verify contents:
    ✓ README.md
@@ -136,9 +136,9 @@ Solution: Don't worry! All your files are there, which is what matters
 
 📊 YOUR PROJECT SUMMARY:
 
-Student: Akyeaw Benjamin Kofi
-ID: 22475622
-Repository: https://github.com/Akyeaw-Benjamin/assignment1-java-22475622
+Student: Kumi Kingsford
+ID: 22482205
+Repository: https://github.com/kumikingsford379/assignment1-java-22482205
 Files: 21 Java files
 Folders: 4 questions
 Commits: 7 commits

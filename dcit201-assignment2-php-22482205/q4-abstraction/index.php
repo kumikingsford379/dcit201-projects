@@ -1,6 +1,6 @@
 <?php
-// Name: Akyeaw Benjamin Kofi
-// Student ID: 22475622
+// Name: Kumi Kingsford
+// Student ID: 22482205
 // Question 4: Abstraction - Test Program
 
 declare(strict_types=1);
@@ -30,7 +30,7 @@ echo "=== REPORT EXPORTERS TEST ===\n\n";
 
 // Create sample student scores
 $studentScores = [
-    ['Student ID' => '22475622', 'Name' => 'Akyeaw Benjamin Kofi', 'Score' => '85'],
+    ['Student ID' => '22482205', 'Name' => 'Kumi Kingsford', 'Score' => '85'],
     ['Student ID' => '22111111', 'Name' => 'Kofi Mensah', 'Score' => '92'],
     ['Student ID' => '22222222', 'Name' => 'Ama Asante', 'Score' => '78'],
     ['Student ID' => '22333333', 'Name' => 'Kwame Boateng', 'Score' => '88']

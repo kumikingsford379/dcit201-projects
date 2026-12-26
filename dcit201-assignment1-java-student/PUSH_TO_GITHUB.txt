@@ -2,7 +2,7 @@
 ║                                                                       ║
 ║                   🚀 READY TO PUSH TO GITHUB 🚀                      ║
 ║                                                                       ║
-║                  Akyeaw Benjamin Kofi (22475622)                  ║
+║                  Kumi Kingsford (22482205)                  ║
 ║                                                                       ║
 ╚═══════════════════════════════════════════════════════════════════════╝
 
@@ -18,14 +18,14 @@ Your assignment has been fully prepared with:
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 📍 REPOSITORY URL:
-https://github.com/Akyeaw-Benjamin/assignment1-java-22475622
+https://github.com/kumikingsford379/assignment1-java-22482205
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 🔐 AUTHENTICATION REQUIRED
 
 The push requires your GitHub credentials. You need to authenticate as
-the repository owner (Akyeaw-Benjamin).
+the repository owner (kumikingsford379).
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -48,7 +48,7 @@ METHOD 1: Command Line (Recommended)
    - Just follow the prompts
    
    Option B: Use Personal Access Token (most common):
-   - Username: Akyeaw-Benjamin
+   - Username: kumikingsford379
    - Password: [Your Personal Access Token]
    
    Don't have a token? Create one:
@@ -70,7 +70,7 @@ METHOD 2: Using GitHub Desktop (If you have it)
 3. Choose: /Users/harrisonessuakwadwobraimah/Downloads/201 projects/dcit201-assignment1-java-student
 4. Click "Publish repository"
 5. Make sure "Keep this code private" is UNCHECKED (must be public!)
-6. Repository name: assignment1-java-22475622
+6. Repository name: assignment1-java-22482205
 7. Click "Publish Repository"
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -80,7 +80,7 @@ METHOD 3: Manual Upload to GitHub
 
 If git push still doesn't work:
 
-1. Go to: https://github.com/Akyeaw-Benjamin/assignment1-java-22475622
+1. Go to: https://github.com/kumikingsford379/assignment1-java-22482205
 
 2. Click "uploading an existing file"
 
@@ -101,7 +101,7 @@ If git push still doesn't work:
 
 ✅ AFTER SUCCESSFUL PUSH:
 
-1. Go to: https://github.com/Akyeaw-Benjamin/assignment1-java-22475622
+1. Go to: https://github.com/kumikingsford379/assignment1-java-22482205
 
 2. Verify you can see:
    ✓ README.md with your name
@@ -140,7 +140,7 @@ If git push still doesn't work:
 
 Problem: "Permission denied" or "403 error"
 Solution: You need to authenticate with YOUR GitHub account credentials
-         (Akyeaw-Benjamin), not the account currently logged in
+         (kumikingsford379), not the account currently logged in
 
 Problem: "Repository not found"
 Solution: Make sure you've created the repository on GitHub first
@@ -167,7 +167,7 @@ git log --oneline
 git push -u origin main
 
 # If you need to re-add remote
-git remote set-url origin https://github.com/Akyeaw-Benjamin/assignment1-java-22475622.git
+git remote set-url origin https://github.com/kumikingsford379/assignment1-java-22482205.git
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 

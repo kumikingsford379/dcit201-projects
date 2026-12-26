@@ -1,9 +1,9 @@
 # DCIT 201 Assignment 1 - Object-Oriented Programming in Java
 
 ## Student Information
-- **Full Name:** Akyeaw Benjamin Kofi
-- **Student ID:** 22475622
-- **GitHub Repository:** https://github.com/Akyeaw-Benjamin/assignment1-java-22475622
+- **Full Name:** Kumi Kingsford
+- **Student ID:** 22482205
+- **GitHub Repository:** https://github.com/kumikingsford379/assignment1-java-22482205
 
 ---
 

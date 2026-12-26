@@ -1,6 +1,6 @@
 <?php
-// Name: Akyeaw Benjamin Kofi
-// Student ID: 22475622
+// Name: Kumi Kingsford
+// Student ID: 22482205
 // Question 1: Encapsulation - Test Program
 
 declare(strict_types=1);
@@ -10,7 +10,7 @@ require_once 'StudentRecord.php';
 echo "=== STUDENT ACADEMIC RECORD TEST ===\n\n";
 
 // Create a student record
-$student = new StudentRecord("22475622", "Akyeaw Benjamin Kofi");
+$student = new StudentRecord("22482205", "Kumi Kingsford");
 echo "Created student record for: {$student->getName()}\n";
 echo "Student ID: {$student->studentId}\n\n";
 

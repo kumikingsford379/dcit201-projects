@@ -1,6 +1,6 @@
 <?php
-// Name: Akyeaw Benjamin Kofi
-// Student ID: 22475622
+// Name: Kumi Kingsford
+// Student ID: 22482205
 // Question 3: Polymorphism - Test Program
 
 declare(strict_types=1);

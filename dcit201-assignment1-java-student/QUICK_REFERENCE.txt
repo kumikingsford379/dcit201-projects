@@ -1,7 +1,7 @@
 ╔═══════════════════════════════════════════════════════════════════════╗
 ║                     QUICK REFERENCE - WISDOM                          ║
 ║                                                                       ║
-║                  Akyeaw Benjamin Kofi (22475622)                  ║
+║                  Kumi Kingsford (22482205)                  ║
 ╚═══════════════════════════════════════════════════════════════════════╝
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -9,7 +9,7 @@
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 □ 1. Update GitHub username in README.md (line 4)
-□ 2. Create GitHub repo: dcit201-assignment1-java-22475622 (PUBLIC!)
+□ 2. Create GitHub repo: dcit201-assignment1-java-22482205 (PUBLIC!)
 □ 3. Push to GitHub
 □ 4. Download ZIP
 □ 5. Submit to Sakai
@@ -25,7 +25,7 @@ git add README.md
 git commit -m "Add GitHub repository URL"
 
 # Push to GitHub (replace YOUR_USERNAME):
-git remote add origin https://github.com/YOUR_USERNAME/dcit201-assignment1-java-22475622.git
+git remote add origin https://github.com/YOUR_USERNAME/dcit201-assignment1-java-22482205.git
 git branch -M main
 git push -u origin main
 

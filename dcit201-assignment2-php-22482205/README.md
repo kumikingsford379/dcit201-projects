@@ -1,9 +1,9 @@
 # DCIT 201 Assignment 2 - Object-Oriented Programming in PHP
 
 ## Student Information
-- **Full Name:** Akyeaw Benjamin Kofi
-- **Student ID:** 22475622
-- **GitHub Repository:** https://github.com/Akyeaw-Benjamin/dcit201-assignment2-php-22475622
+- **Full Name:** Kumi Kingsford
+- **Student ID:** 22482205
+- **GitHub Repository:** https://github.com/kumikingsford379/dcit201-assignment2-php-22482205
 
 ---
 
@@ -41,8 +41,8 @@ php index.php
 ```
 === STUDENT ACADEMIC RECORD TEST ===
 
-Created student record for: Akyeaw Benjamin Kofi
-Student ID: 22475622
+Created student record for: Kumi Kingsford
+Student ID: 22482205
 
 Test 1: Adding valid scores
 Adding DCIT 201 with score 85: SUCCESS
@@ -85,7 +85,7 @@ Test 10: Creating student with invalid ID
 Caught exception: Student ID must be exactly 8 digits
 
 === FINAL SUMMARY ===
-Student: Akyeaw Benjamin Kofi (22475622)
+Student: Kumi Kingsford (22482205)
 Courses: 4
 Average: 80.5
 ```
@@ -185,7 +185,7 @@ getName() and getFee() behavior through polymorphism.
 
 === CSV EXPORT ===
 Student ID,Name,Score
-22475622,Akyeaw Benjamin Kofi,85
+22482205,Kumi Kingsford,85
 22111111,Kofi Mensah,92
 22222222,Ama Asante,78
 22333333,Kwame Boateng,88
@@ -198,7 +198,7 @@ Generated on 2024-12-24 15:30:57
 
 | Student ID | Name | Score |
 | --- | --- | --- | 
-| 22475622 | Akyeaw Benjamin Kofi | 85 |
+| 22482205 | Kumi Kingsford | 85 |
 | 22111111 | Kofi Mensah | 92 |
 | 22222222 | Ama Asante | 78 |
 | 22333333 | Kwame Boateng | 88 |
@@ -400,7 +400,7 @@ However, all code was written and tested by me, and I understand every line of t
 
 ## Repository Structure
 ```
-dcit201-assignment2-php-22475622/
+dcit201-assignment2-php-22482205/
 ├── README.md
 ├── output/
 │   ├── lab_scores.csv
